@@ -208,6 +208,7 @@
 
 ### Productivity
 
+- [Afterword](https://getafterword.me/) - Bot-free Mac meeting notes and transcription that run 100% locally on Apple Silicon and save plain Markdown files.
 - [Alfred](https://www.alfredapp.com/) - Boosts your efficiency and productivity.
 - [BetterTouchTool](https://folivora.ai) - Configure gestures for mouse and actions for keyboard shortcuts.
 - [Clipbara](https://github.com/mobrava/Clipbara) - Free Paste-like clipboard manager with pinboards, Quick Look previews, and one-click copying. [![Open-Source Software][OSS Icon]](https://github.com/mobrava/Clipbara) ![Freeware][Freeware Icon]
